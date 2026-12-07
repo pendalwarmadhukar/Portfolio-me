@@ -109,6 +109,8 @@ I'm a 3rd-year B.Tech Cyber Security student focused on **SOC & Blue Team operat
 
 <h2 align="center">🚀 Featured Projects</h2>
 
+**Public project:** [Adaptive AI Shield](https://github.com/pendalwarmadhukar/Adaptive-AI-Shield) classifies risky LLM inputs and applies allow, review, or block policies. The README distinguishes the public scanner from the gateway tested locally with a mock provider.
+
 <table align="center">
 <tr>
 <td width="50%" valign="top">
@@ -124,7 +126,6 @@ AWS IAM, S3, EC2, AWS CLI, secure configuration, encryption and security best pr
 ![EC2](https://img.shields.io/badge/EC2-1a2980?style=flat-square)
 ![AWS CLI](https://img.shields.io/badge/AWS_CLI-1a2980?style=flat-square)
 
-[🔗 Repository](https://github.com/pendalwarmadhukar/REPO-NAME)
 
 </td>
 <td width="50%" valign="top">
@@ -141,7 +142,6 @@ AWS security monitoring, activity visibility and security alerting.
 ![SNS](https://img.shields.io/badge/SNS-1a2980?style=flat-square)
 ![Linux](https://img.shields.io/badge/Linux-1a2980?style=flat-square)
 
-[🔗 Repository](https://github.com/pendalwarmadhukar/REPO-NAME)
 
 </td>
 </tr>
@@ -159,7 +159,6 @@ Secure CI/CD pipeline integrating Docker and Trivy for container security scanni
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-1a2980?style=flat-square)
 ![Flask](https://img.shields.io/badge/Flask-1a2980?style=flat-square)
 
-[🔗 Repository](https://github.com/pendalwarmadhukar/REPO-NAME)
 
 </td>
 <td width="50%" valign="top">
@@ -174,7 +173,6 @@ Linux-based network monitoring using Bash and Nmap for auditing, scanning, and l
 ![Nmap](https://img.shields.io/badge/Nmap-1a2980?style=flat-square)
 ![Networking](https://img.shields.io/badge/Networking-1a2980?style=flat-square)
 
-[🔗 Repository](https://github.com/pendalwarmadhukar/REPO-NAME)
 
 </td>
 </tr>
@@ -191,7 +189,6 @@ Identifying potentially fraudulent credit card transactions using ML.
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-26d0ce?style=flat-square)
 ![Data Analysis](https://img.shields.io/badge/Data_Analysis-26d0ce?style=flat-square)
 
-[🔗 Repository](https://github.com/pendalwarmadhukar/REPO-NAME)
 
 </td>
 <td width="50%" valign="top">
@@ -205,7 +202,6 @@ AI-based security project focused on spam detection and analysis.
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-26d0ce?style=flat-square)
 ![AI](https://img.shields.io/badge/AI-26d0ce?style=flat-square)
 
-[🔗 Repository](https://github.com/pendalwarmadhukar/REPO-NAME)
 
 </td>
 </tr>
