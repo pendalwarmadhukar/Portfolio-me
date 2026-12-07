@@ -359,6 +359,8 @@ export const Projects: React.FC = () => {
               {filteredProjects.map((project) => (
                 <motion.div
                   key={project.id}
+                  id={project.id}
+                  style={{ scrollMarginTop: '7rem' }}
                   layout
                   initial={{ opacity: 0, scale: 0.95, y: 15 }}
                   animate={{ opacity: 1, scale: 1, y: 0 }}

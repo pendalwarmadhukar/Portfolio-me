@@ -153,7 +153,7 @@ export const PROJECTS: Project[] = [
     title: "SentinelDesk — SOC Monitoring & Incident Response",
     category: "SOC & Incident Response",
     shortDescription: "A SOC dashboard prototype for reviewing simulated security alerts, severity-based triage, investigation status, escalation, and incident tracking.",
-    overview: "SentinelDesk is a full-stack SOC dashboard prototype built to practise alert monitoring and incident-handling workflows. It presents simulated security events, severity-based views, incident status tracking, and analyst actions in one interface.",
+    overview: "SentinelDesk is a SOC training prototype. In a typical exercise, the analyst opens a simulated alert, checks its severity, records an investigation note, and marks the alert for escalation or closure. The dashboard keeps the notes and status together so another analyst can see what happened. This is a lab project, not a production SOC.",
     problemStatement: "Security operations teams require unified, real-time dashboards that consolidate alert triage, threat intelligence, incident tracking, and compliance reporting into a single platform — eliminating the need to context-switch across multiple disconnected tools during active incident response.",
     solution: "Built a React, Node.js, Express.js, and MongoDB dashboard with severity-based alert filtering, investigation-status workflows, and incident tracking for a simulated SOC environment.",
     technologies: ["React", "Node.js", "Express.js", "MongoDB", "Recharts", "Tailwind CSS", "JWT", "WebSocket"],
@@ -170,7 +170,6 @@ export const PROJECTS: Project[] = [
       "Incident status tracking across open, investigating, escalated, resolved, and false-positive states",
       "Analyst workflow for recording investigation notes and escalation actions"
     ],
-    githubUrl: "https://github.com/pendalwarmadhukar/SentinelDesk",
     demoUrl: "https://sentineldesk-soc-nu.vercel.app",
     imageFallbackGradient: "from-slate-950 via-cyan-950 to-blue-950",
     customVisualType: "sentineldesk-soc"
@@ -180,7 +179,7 @@ export const PROJECTS: Project[] = [
     title: "VulnRemedy AI — Vulnerability Findings & Remediation Workflow",
     category: "Vulnerability Management",
     shortDescription: "A vulnerability-management application for authorised web-target scans, severity-based findings, remediation tracking, and re-scan verification.",
-    overview: "VulnRemedy AI helps authorised users organise scan results, review vulnerability findings, record remediation progress, and verify fixes with follow-up scans. AI assistance provides explanations and remediation proposals for human review.",
+    overview: "VulnRemedy AI turns a finding from an authorised review into a trackable task. The reviewer records the finding and its severity, documents the fix, then checks it again and records whether it remains open. AI explanations are suggestions for the reviewer, not changes the tool applies automatically.",
     problemStatement: "Security findings need a clear workflow so that teams can understand severity, track remediation work, and confirm whether a finding is still present after a fix.",
     solution: "Built a Python FastAPI backend and React/TypeScript frontend with persistent finding workflows using MongoDB or SQLite, plus optional AI-assisted explanations and remediation proposals.",
     technologies: ["Python", "FastAPI", "React", "TypeScript", "MongoDB", "SQLite"],
@@ -191,7 +190,6 @@ export const PROJECTS: Project[] = [
       "AI-assisted explanations and proposed fixes that require human review",
       "Re-scan workflow to verify whether findings remain"
     ],
-    githubUrl: "https://github.com/pendalwarmadhukar/VulnRemedy-AI",
     imageFallbackGradient: "from-emerald-950 via-slate-900 to-cyan-950"
   },
   {
