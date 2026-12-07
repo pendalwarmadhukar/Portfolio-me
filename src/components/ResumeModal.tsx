@@ -60,7 +60,7 @@ Programming: Python, C++, JavaScript, SQL | Data: Pandas, machine-learning funda
 SELECTED SECURITY PROJECTS
 1. SentinelDesk — SOC Monitoring & Incident Response Dashboard
    Built a SOC dashboard prototype to review simulated security alerts, filter by severity, track investigation status, and document investigation and escalation workflows.
-   GitHub: https://github.com/pendalwarmadhukar/SentinelDesk
+   Case study: https://portfolio-madhukar.vercel.app/#sentineldesk-soc
    Demo: https://sentineldesk-soc-nu.vercel.app/
 
 2. NetSentinel — Linux Host & Network Auditing
@@ -69,7 +69,7 @@ SELECTED SECURITY PROJECTS
 
 3. VulnRemedy AI — Vulnerability Findings & Remediation Workflow
    Built a workflow for authorised web-target scanning, severity-based finding management, remediation notes, and re-scan verification. AI-generated remediation changes are proposals for human review.
-   GitHub: https://github.com/pendalwarmadhukar/VulnRemedy-AI
+   Case study: https://portfolio-madhukar.vercel.app/#vulnremedy-ai
 
 ACADEMIC / INDUSTRY-ORIENTED PROJECT TRAINING
 Vulnerability Assessment Training (Third Year): Practised identifying and analysing potential security weaknesses in systems and applications.
